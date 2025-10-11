@@ -77,27 +77,4 @@ export async function actualizarProducto(producto) {
     }
 
 }
-
-
-//obtenerProductos()
-//console.log("")
-//obtenerProducto("products/2")
-
-/*
-agregarProducto({
-"title": "Prueba",
-"price": 100,
-"category": "prueba",
-})*/
-
-//eliminarProducto("products/2")
-//obtenerProducto(1)
-/*
-actualizarProducto({
-"id": 1,
-"title": "Prueba",
-"price": 100,
-"description": "producto de prueba",
-"category": "prueba",
-"image": "http://example.com"
-})*/
+    
